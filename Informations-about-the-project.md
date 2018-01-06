@@ -2,9 +2,12 @@
 
 Serris Code Editor is a **free modular code editor** for the Universal Windows Platform (Hololens, Xbox, Windows Mobile, Desktop etc...), so **only compatible with Windows 10** and **available on the Windows Store**. 
 
-This code editor is created by **DeerisLeGris (Seeris)** under the **MIT licence**, so you can fork the project or help me to build it ! :)
+This code editor is created by **DeerisLeGris (Seeris)** under the **MIT license**, so you can fork the project or help me to build it ! :)
 
 ![](https://yoshilegris.files.wordpress.com/2017/06/pre-alpha_7.png)
+
+***
+This version of Serris Code Editor on this GitHub are totally different compared to the ancient version of the editor available in the Windows Store: **the application has been rewrited since August 2017** for clean the project, create a real modular code editor and used **Monaco Editor** by Microsoft (also **used in Visual Studio Code**) instead of Ace Editor used in the ancient version.
 
 ## Modular aspect
 
