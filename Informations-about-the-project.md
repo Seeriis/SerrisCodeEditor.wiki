@@ -17,7 +17,7 @@ Serris Code Editor works with modules **written in JavaScript and JSON**, so it'
 
 But you can also **create a UI for your modules with HTML and CSS**, or widgets for **create controls for your module** in the toolbar of Serris Code Editor.
 
-If you want to look how to create modules for the editor, you can look here !
+If you want to look how to create modules for the editor, you can look [here](https://github.com/Seeris/SerrisCodeEditor/wiki/Modules) !
 
 ## More links
 
