@@ -1,0 +1,1 @@
+* "Welcome page":https://github.com/Seeris/SerrisCodeEditor/wiki
