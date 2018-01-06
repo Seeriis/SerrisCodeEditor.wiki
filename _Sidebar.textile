@@ -4,3 +4,4 @@
 ** "Create the base":https://github.com/Seeris/SerrisCodeEditor/wiki/Creating-the-base
 ** "Writing your module":https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module
 ** "Module package and installation":https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation
+* "API documentation":https://github.com/Seeris/SerrisCodeEditor/wiki/API-documentation
