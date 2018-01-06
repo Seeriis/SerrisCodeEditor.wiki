@@ -7,7 +7,7 @@ This code editor is created by **DeerisLeGris (Seeris)** under the **MIT license
 ![](https://yoshilegris.files.wordpress.com/2017/06/pre-alpha_7.png)
 
 ***
-This version of Serris Code Editor on this GitHub are totally different compared to the ancient version of the editor available in the Windows Store: **the application has been rewrited since August 2017** for clean the project, create a real modular code editor and used **Monaco Editor** by Microsoft (also **used in Visual Studio Code**) instead of Ace Editor used in the ancient version.
+This version of Serris Code Editor on this GitHub are totally different compared to the old version of the editor available in the Windows Store: **the application has been rewrited since August 2017** for clean the project, create a real modular code editor and used **Monaco Editor** by Microsoft (also **used in Visual Studio Code**) instead of Ace Editor used in the ancient version.
 
 ## Modular aspect
 
@@ -17,4 +17,4 @@ WIP
 
 You can check out my blog for more informations about the project: https://yoshilegris.wordpress.com/2017/06/04/join-the-private-beta-of-serris-code-editor-marne-la-vallee-update-1-0/
 
-Or directly download [here](https://www.microsoft.com/en-us/store/p/serris-code-editor/9nblggh4rm22YG5yfOE9us) the **ancient version** of Serris Code Editor on the Windows Store !
+Or directly download [here](https://www.microsoft.com/en-us/store/p/serris-code-editor/9nblggh4rm22YG5yfOE9us) the **old version** of Serris Code Editor on the Windows Store !
