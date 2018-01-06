@@ -5,8 +5,8 @@
 Firstly, you need to know Javascript and a little bit the JSON for create modules (and HTML/CSS for create UI).
 
 And secondly, you need to choose what type of module you want to create and then click on him for know how to create him:
-* Theme
-* Addon
+* [Theme](#theme)
+* [Addon](#addon)
 * Compilator **(not available currently)**
 * Code editor language **(not available currently)**
 * Translation **(not available currently)**
@@ -52,4 +52,4 @@ And secondly, you need to choose what type of module you want to create and then
 
 ***
 
-### Module
+### Addon
