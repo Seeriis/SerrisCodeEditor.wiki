@@ -15,7 +15,7 @@ Serris Code Editor works with modules **written in JavaScript and JSON**, so it'
 
 > For example, the currently available themes and addons in the editor like the "save addon" (who give you the possibility to save your files) are modules written in JavaScript/JSON and not in C#.
 
-But you can also create a UI for your modules with HTML and CSS, or widgets for create controls for your module in the toolbar of Serris Code Editor.
+But you can also **create a UI for your modules with HTML and CSS**, or widgets for **create controls for your module** in the toolbar of Serris Code Editor.
 
 If you want to look how to create modules for the editor, you can look here !
 
