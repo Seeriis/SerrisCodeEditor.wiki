@@ -1,2 +1,3 @@
 * "Welcome page":https://github.com/Seeris/SerrisCodeEditor/wiki
 * "About the project":https://github.com/Seeris/SerrisCodeEditor/wiki/Informations-about-the-project
+* "Modules":https://github.com/Seeris/SerrisCodeEditor/wiki/Modules
