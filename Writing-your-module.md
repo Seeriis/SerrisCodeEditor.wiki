@@ -94,3 +94,5 @@ Now it's time to set the data of your theme: you have just to **modify theme.jso
 - After that, you gonna create your module package for install your theme in Serris !
 
 ## Addon
+
+Now it's time to **add the files** (JavaScript, HTML pages etc...) of your addon and write the **main.js** !
