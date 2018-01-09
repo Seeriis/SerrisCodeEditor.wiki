@@ -55,7 +55,7 @@ And secondly, you need to choose what type of module you want to create and then
 
 > **ModuleVersion:** version of your module
 
-* Now it's time to create your theme !
+* [Now it's time to create your theme !](https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module#theme)
 
 ***
 
