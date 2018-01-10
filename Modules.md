@@ -6,6 +6,6 @@ Since the code editor are modular, he need to have modules for working. So it's 
 
 ## Tutorial
 
-- [Creating the base of your module](https://github.com/Seeris/SerrisCodeEditor/wiki/Creating-the-base)
-- [Writing your module](https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module)
-- [Creating your module package and install it](https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation)
+- [1) Creating the base of your module](https://github.com/Seeris/SerrisCodeEditor/wiki/Creating-the-base)
+- [2) Writing your module](https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module)
+- [3) Creating your module package and install it](https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation)
