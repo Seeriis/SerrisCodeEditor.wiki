@@ -108,4 +108,4 @@ And secondly, you need to choose what type of module you want to create and then
 
 > **JSFilesPathList:** string array for add the paths of JavaScript files of your module (in the order of their execution)
 
-* Now it's time to create your addon !
+* [Now it's time to create your addon !](https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module#addon)
