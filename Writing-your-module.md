@@ -91,8 +91,72 @@ Now it's time to set the data of your theme: you have just to **modify theme.jso
 
 > **A (color parameter)**: alpha (transparency) color in RGBA
 
-- After that, you gonna create your module package for install your theme in Serris !
+- [After that, you gonna create your module package for install your theme in Serris !](https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation)
 
 ## Addon
 
 Now it's time to **add the files** (JavaScript, HTML pages etc...) of your addon and write the **main.js** !
+
+- Firstly, add this content in the "main.js" file and modify it:
+```javascript
+//This is the default function executed (example: in the modules manager)
+function main()
+{
+
+    //This function send a information notification text to the console
+    sceelibs.consoleManager.sendConsoleInformationNotification("My module work !");
+
+}
+
+//This function is executed when the editor code view is ready - you can remove it if it's unnecessary for your module -
+function onEditorViewReady()
+{
+
+}
+
+//This function is executed when the editor start - you can remove it if it's unnecessary for your module -
+function onEditorStart()
+{
+
+}
+
+//This function is executed when the widget of your module is pinned or initialized by the editor - you can remove it if it's unnecessary for your module -
+function whenModuleIsPinned()
+{
+    
+}
+```
+
+- If you want to create a widget for your module (you have set **CanBePinnedToToolBar to true in the infos.json**), so create the "**widget.json**" file in your module folder, and add this content and modify it:
+
+```json
+[
+  {
+    "Type": 0,
+    "WidgetName": "button_test",
+    "FunctionName": "main",
+    "IconButton": ""
+  },
+  {
+    "Type": 1,
+    "WidgetName": "textbox_test",
+    "FunctionName": "main",
+    "PlaceHolderText": "Default text !"
+  }
+]
+```
+_You can add many widget controls as you want (or remove one of them in this example) !_
+
+> **Type**: 0 = button control and 1 = textbox control
+
+> **WidgetName**: the identification name of your widget control (for control it in the code)
+
+> **FunctionName**: the function executed when you push the button or press enter in the textbox control
+
+> **PlaceHolderText (only for textbox)**: the default text in your textbox control
+
+> **IconButton (only for button)**: the Segoe MDL2 icon of your button (here the cheat sheet http://modernicons.io/segoe-mdl2/cheatsheet/ )
+
+- If you want to create a UI for your module, it's like create a website: you have just to create a HTML page with CSS and JavaScript if you want (for more explanation, please look the API documentation) !
+
+- [After that, you gonna create your module package for install your addon in Serris !](https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation)
