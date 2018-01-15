@@ -7,3 +7,4 @@ Serris Code Editor wiki
 ** "2) Writing your module":https://github.com/Seeris/SerrisCodeEditor/wiki/Writing-your-module
 ** "3) Module package and installation":https://github.com/Seeris/SerrisCodeEditor/wiki/Module-package-and-installation
 * "API documentation":https://github.com/Seeris/SerrisCodeEditor/wiki/API-documentation
+** "TabsManager":https://github.com/Seeris/SerrisCodeEditor/wiki/TabsManager-API-documentation
