@@ -98,7 +98,23 @@ _Minimal SCEELibs version required: **0.5**_
 
 _Minimal SCEELibs version required: **0.5**_
 
+***
+
 ### TabIDs
+_Minimal SCEELibs version required: **0.5**_
+
+**Properties**
+
+- listID: **int**
+> The ID of the list where are the tab
+
+_Minimal SCEELibs version required: **0.5**_
+
+***
+
+- tabID: **int**
+> The ID of the tab on the list
+
 _Minimal SCEELibs version required: **0.5**_
 
 ## Enumerations
